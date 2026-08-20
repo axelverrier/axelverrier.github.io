@@ -12,7 +12,7 @@ include-in-header:
 ::: {.name-row}
 # Axel Verrier
 
-[📄 CV](cv-092025.pdf){.btn .btn-outline-dark .btn-sm .cv-btn role="button"}
+[📄 CV](cv-082026.pdf){.btn .btn-outline-dark .btn-sm .cv-btn role="button"}
 :::
 
 PhD candidate at Ecole des Mines – PSL  
@@ -25,6 +25,10 @@ I'm a PhD candidate under the supervision of [Renaud Coulomb](https://sites.goog
 I am a replicator for The Economic Journal and The Econometrics Journal. 
 
 ## RESEARCH
+
+**Undue profits: rents and historical capital accumulation in fossil fuels industries**  
+A. Verrier, F. d’Agrain, F. Henriet and R. Coulomb (in progress)  
+*Presented at: CEDP internal PhD seminar 2026 (Mines-PSL, France), Doctoriales i3 2026 (ENSTA, France)*
 
 **Quantifying digital innovation for the twin transition: Historical trends, current landscape and links with environmental innovation**  
 Aklilu, A., D. Dussaux and A. Verrier, *OECD Environment Working Papers* (2025)  
@@ -41,10 +45,10 @@ Aklilu, A., D. Dussaux and A. Verrier, *OECD Environment Working Papers* (2025)
 
 </details>
 
-
+<!--
 ## PRESENTATIONS
 2026: CEDP internal PhD seminar, Doctoriales i3 2026
-
+-->
 
 ## OTHER
 
