@@ -118,6 +118,23 @@ details.faq-item summary {
   color: #333;
 }
 
+.affiliation {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #777;
+}
+
+.aff-mark {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: #777;
+  margin-left: 0.1em;
+  vertical-align: 1.05em;
+  line-height: 0;
+}
+
 .copyright {
   margin-top: 8rem;
   padding-top: 1.25rem;
