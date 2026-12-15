@@ -1,7 +1,7 @@
 project:
   type: website
   resources:
-    - cv-082026.pdf
+    - cv-122026.pdf
     - favicon.svg
   output-dir: docs
   render:

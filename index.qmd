@@ -12,7 +12,7 @@ include-in-header:
 ::: {.name-row}
 # Axel Verrier
 
-[📄 CV](cv-082026.pdf){.btn .btn-outline-dark .btn-sm .cv-btn role="button"}
+[📄 CV](cv-122026.pdf){.btn .btn-outline-dark .btn-sm .cv-btn role="button"}
 :::
 
 PhD candidate at Ecole des Mines – PSL  
@@ -21,8 +21,7 @@ Environmental and energy economics
 [axel.verrier@minesparis.psl.eu](mailto:axel.verrier@minesparis.psl.eu)
 
 ## ABOUT
-I'm a PhD candidate under the supervision of [Renaud Coulomb](https://sites.google.com/site/renaudcoulomb/) and Damien Goetz.  
-I am a replicator for The Economic Journal and The Econometrics Journal. 
+I am a PhD candidate in environmental economics mainly working on energy and natural resource markets. My core research agenda focuses on how such markets and their distortions impact welfare. I tackle these issues using novel data and various empirical methods (optimization, econometrics).
 
 ## RESEARCH
 
